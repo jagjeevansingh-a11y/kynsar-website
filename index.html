@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kynsar Energy Pvt. Ltd</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            padding: 20px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        header .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        header h1 {
+            font-size: 28px;
+            font-weight: 700;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 20px;
+            transition: opacity 0.3s;
+        }
+        
+        nav a:hover {
+            opacity: 0.8;
+        }
+        
+        .hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 100px 20px;
+            text-align: center;
+        }
+        
+        .hero h2 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+        
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 30px;
+            opacity: 0.9;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background: white;
+            color: #667eea;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: 600;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        .section {
+            padding: 80px 20px;
+        }
+        
+        .section h3 {
+            font-size: 36px;
+            margin-bottom: 40px;
+            text-align: center;
+            color: #1e3c72;
+        }
+        
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+        
+        .card {
+            background: white;
+            border-radius: 8px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+        }
+        
+        .card h4 {
+            color: #667eea;
+            margin-bottom: 15px;
+            font-size: 22px;
+        }
+        
+        .card p {
+            color: #666;
+            line-height: 1.8;
+        }
+        
+        .about-section {
+            background: #f8f9fa;
+        }
+        
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+        }
+        
+        .about-content h4 {
+            color: #667eea;
+            margin-bottom: 15px;
+            font-size: 24px;
+        }
+        
+        .about-content p {
+            color: #666;
+            margin-bottom: 15px;
+            line-height: 1.8;
+        }
+        
+        footer {
+            background: #1e3c72;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 50px;
+        }
+        
+        footer p {
+            margin-bottom: 10px;
+        }
+        
+        .social-links {
+            margin: 15px 0;
+        }
+        
+        .social-links a {
+            color: white;
+            text-decoration: none;
+            margin: 0 10px;
+            transition: opacity 0.3s;
+        }
+        
+        .social-links a:hover {
+            opacity: 0.7;
+        }
+        
+        @media (max-width: 768px) {
+            header .container {
+                flex-direction: column;
+                gap: 15px;
+            }
+            
+            nav a {
+                margin: 0 10px;
+                font-size: 14px;
+            }
+            
+            .hero h2 {
+                font-size: 32px;
+            }
+            
+            .about-content {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>⚡ Kynsar Energy</h1>
+            <nav>
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <h2>Welcome to Kynsar Energy Pvt. Ltd</h2>
+        <p>Powering India's Future with Sustainable Energy Solutions</p>
+        <a href="#contact" class="btn">Get Started</a>
+    </section>
+
+    <section id="about" class="section about-section">
+        <div class="container">
+            <h3>About Us</h3>
+            <div class="about-content">
+                <div>
+                    <h4>Our Mission</h4>
+                    <p>At Kynsar Energy Pvt. Ltd, we are committed to delivering innovative and sustainable energy solutions that power businesses and communities across India.</p>
+                    <p>With cutting-edge technology and a dedicated team, we provide reliable, efficient, and eco-friendly energy services.</p>
+                </div>
+                <div>
+                    <h4>Our Vision</h4>
+                    <p>To become India's leading provider of sustainable energy solutions, driving the transition to a cleaner, greener future.</p>
+                    <p>We believe in innovation, reliability, and partnership to create lasting value for all stakeholders.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="section">
+        <div class="container">
+            <h3>Our Services</h3>
+            <div class="cards">
+                <div class="card">
+                    <h4>🔋 Renewable Energy</h4>
+                    <p>Harness the power of solar and wind energy with our comprehensive renewable energy solutions.</p>
+                </div>
+                <div class="card">
+                    <h4>⚙️ Energy Consulting</h4>
+                    <p>Expert guidance on energy efficiency, optimization, and sustainability strategies for your business.</p>
+                </div>
+                <div class="card">
+                    <h4>🔌 Smart Grid Solutions</h4>
+                    <p>Advanced smart grid technology for efficient energy distribution and management.</p>
+                </div>
+                <div class="card">
+                    <h4>📊 Energy Analytics</h4>
+                    <p>Real-time monitoring and analytics to optimize your energy consumption and reduce costs.</p>
+                </div>
+                <div class="card">
+                    <h4>🌱 Sustainability</h4>
+                    <p>Comprehensive sustainability programs to reduce your carbon footprint and environmental impact.</p>
+                </div>
+                <div class="card">
+                    <h4>🛠️ Maintenance & Support</h4>
+                    <p>24/7 technical support and maintenance services for all your energy infrastructure.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section about-section">
+        <div class="container">
+            <h3>Get In Touch</h3>
+            <div class="about-content">
+                <div>
+                    <h4>Contact Information</h4>
+                    <p><strong>Email:</strong> info@kynsarenergy.com</p>
+                    <p><strong>Phone:</strong> +91 (0) XXXX-XXX-XXX</p>
+                    <p><strong>Address:</strong> Kynsar Energy Pvt. Ltd<br>New Delhi, India</p>
+                </div>
+                <div>
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#">LinkedIn</a> | 
+                        <a href="#">Twitter</a> | 
+                        <a href="#">Facebook</a> | 
+                        <a href="#">Instagram</a>
+                    </div>
+                    <p style="margin-top: 20px; color: #667eea; font-weight: 600;">Ready to partner with us?</p>
+                    <p>Contact our team today to discuss how we can help power your business sustainably.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Kynsar Energy Pvt. Ltd. All rights reserved.</p>
+        <p>Powering India's Sustainable Future</p>
+    </footer>
+</body>
+</html>
